@@ -1,0 +1,102 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    font-family:Arial;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(45deg, #050505, #0a0a0a, #00101f, #18002c);
+    background-size: 400% 400%;
+    animation: darkAnim 10s ease infinite;
+    overflow:hidden;
+}
+
+@keyframes darkAnim {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+.particle{
+    position:absolute;
+    width:6px;
+    height:6px;
+    background:#66ccff;
+    opacity:0.4;
+    border-radius:50%;
+    animation: float 7s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%{ transform:translateY(0); opacity:0.3; }
+    50%{ transform:translateY(-120px); opacity:0.8; }
+    100%{ transform:translateY(0); opacity:0.3; }
+}
+
+.box{
+    width:380px;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    color:#e8e8e8;
+    backdrop-filter: blur(12px);
+    background: rgba(0,0,0,0.35);
+    border:3px solid transparent;
+    animation: neonBorder 3s infinite linear;
+}
+
+@keyframes neonBorder{
+    0%{ border-color:#0066ff; box-shadow:0 0 20px #0066ff; }
+    50%{ border-color:#9900ff; box-shadow:0 0 20px #9900ff; }
+    100%{ border-color:#00eaff; box-shadow:0 0 20px #00eaff; }
+}
+
+#output{
+    font-size:28px;
+    font-weight:bold;
+    margin-bottom:25px;
+    color:#ffffff;
+    text-shadow:0 0 10px #00aaff;
+    min-height:60px;
+    letter-spacing:1px;
+}
+
+button{
+    padding:14px 32px;
+    background:#005eff;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-size:20px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.2s;
+    box-shadow:0 0 15px #0046c7;
+}
+
+button:hover{
+    transform:scale(1.08);
+    background:#0a84ff;
+    box-shadow:0 0 25px #006bff;
+}
+
+.credit{
+    position:fixed;
+    bottom:12px;
+    left:12px;
+    color:#00d9ff;
+    font-size:18px;
+    font-weight:bold;
+    text-shadow:0 0 10px #00baff;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    0%{ opacity:0.6; }
+    100%{ opacity:1; }
+}
